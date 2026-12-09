@@ -329,6 +329,10 @@ html[data-theme="light"] .banner-info{background:#eaf3ff;border-color:#b9d4f5;co
   *{animation-duration:.001ms !important;transition-duration:.001ms !important}
 }
 
+@media(max-width:719px){
+  .kanban{grid-auto-flow:row;grid-auto-columns:auto;overflow:visible}
+  .col{min-height:0}
+}
 @media(max-width:480px){
   .brand-text small{display:none}
   .brand-mark{width:34px;height:34px;font-size:16px;border-radius:10px}
