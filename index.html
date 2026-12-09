@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0d12">
+<meta name="description" content="مقر شركة افتراضي ثلاثي الأبعاد: تدخل المكتب، تشوف الفريق، وتدير المهام من نفس المكان.">
+<title>المقر — مكتب افتراضي ثلاثي الأبعاد</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0d12'/%3E%3Cpath d='M32 14 52 26v22H12V26z' fill='none' stroke='%23d4af37' stroke-width='3'/%3E%3Crect x='27' y='34' width='10' height='14' fill='%23d4af37'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/theme.css">
+</head>
+<body>
+<div id="app" class="app">
+  <header class="topbar">
+    <button class="brand" id="brandBtn" type="button" title="المقر">
+      <span class="brand-mark" id="brandMark">م</span>
+      <span class="brand-text">
+        <strong id="brandName">المقر</strong>
+        <small id="brandField">مكتب افتراضي</small>
+      </span>
+    </button>
+    <div class="topbar-tools">
+      <button class="chip chip-sync" id="syncChip" type="button" title="حالة الحفظ">…</button>
+      <label class="role-wrap" title="معاينة الصلاحيات">
+        <span class="sr-only">الدور</span>
+        <select id="roleSelect" class="role-select">
+          <option value="owner">المالك</option>
+          <option value="team">عضو فريق</option>
+          <option value="client">عميل</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main id="view" class="view" tabindex="-1"></main>
+
+  <nav class="tabbar" id="tabbar" aria-label="التنقل"></nav>
+</div>
+
+<div id="sheetRoot"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/store.js"></script>
+<script src="assets/scene.js"></script>
+<script src="assets/ui.js"></script>
+<script src="assets/main.js"></script>
+</body>
+</html>
