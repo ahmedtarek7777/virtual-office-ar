@@ -97,6 +97,7 @@ button{font-family:inherit;font-size:inherit;color:inherit}
   border-radius:999px;padding:6px 10px;font-size:12px;cursor:pointer;
 }
 .view{flex:1;padding-bottom:14px}
+@media(min-width:860px){.view{padding-bottom:78px}}
 .tabbar{
   position:fixed;inset-inline:0;bottom:0;z-index:40;
   display:flex;justify-content:space-around;gap:2px;
