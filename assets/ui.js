@@ -98,8 +98,8 @@ window.VO = window.VO || {};
     var b = VO.todayBuckets(s);
     var stage = mode === '2d'
       ? '<div class="row-between" style="margin:2px 2px 8px">' +
-        '<span class="tiny muted">عرض 2D — نفس الوظائف، أخف على الموبايل</span>' +
-        '<button class="btn btn-sm" type="button" data-view="3d">العرض ثلاثي الأبعاد</button></div>' + floor2dHTML(s)
+        '<span class="tiny muted">عرض 2D — أخف على الموبايل</span>' +
+        '<button class="btn btn-sm" type="button" data-view="3d">3D</button></div>' + floor2dHTML(s)
       : '<div class="office-wrap">' +
         '<canvas class="office-canvas" id="officeCanvas" aria-label="مقر ثلاثي الأبعاد"></canvas>' +
         '<div class="office-overlay">' +
