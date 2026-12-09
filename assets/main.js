@@ -24,7 +24,7 @@
       { id: 'tasks', label: 'المهام' },
       { id: 'today', label: 'اليوم' }
     ];
-    if (s.settings.showLeads) tabs.push({ id: 'leads', label: 'العملاء' });
+    if (role === 'owner' && s.settings.showLeads) tabs.push({ id: 'leads', label: 'العملاء' });
     if (role === 'owner') tabs.push({ id: 'settings', label: 'الإعدادات' });
     return tabs;
   }
